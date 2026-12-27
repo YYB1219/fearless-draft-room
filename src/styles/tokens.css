@@ -1,0 +1,53 @@
+/* Fearless Draft Room — Dark-Gold Pro Broadcast Design Tokens */
+:root {
+  /* Obsidian navy surfaces with clear luminance separation */
+  --bg-canvas: #070b12;
+  --bg-well: #0b111b;
+  --bg-panel: #111926;
+  --bg-elevated: #172233;
+  --bg-hover: #1d2b40;
+
+  /* Crisp 1px broadcast hairlines */
+  --border-subtle: rgba(148, 173, 206, 0.14);
+  --border-strong: rgba(148, 173, 206, 0.28);
+  --border-gold: rgba(228, 196, 119, 0.45);
+
+  /* Typography colors */
+  --text-primary: #f1f4f9;
+  --text-secondary: #bcc8d9;
+  --text-muted: #7e90a8;
+
+  /* Broadcast signal colors */
+  --gold: #e4c477;
+  --gold-bright: #f4dca0;
+  --gold-dim: rgba(228, 196, 119, 0.14);
+  --gold-ink: #1a1407;
+
+  --blue: #4ea1ff;
+  --blue-dim: rgba(78, 161, 255, 0.14);
+  --blue-border: rgba(78, 161, 255, 0.42);
+
+  --red: #f06a64;
+  --red-dim: rgba(240, 106, 100, 0.14);
+  --red-border: rgba(240, 106, 100, 0.42);
+
+  --danger: #e2554f;
+  --violet: #b694f0;
+  --emerald: #38c994;
+
+  /* Typography */
+  --font-display: 'Barlow Condensed', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Disciplined radii (no bloated 999px multi-field form pills) */
+  --r-xs: 4px;
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 12px;
+
+  /* Shadows & transitions */
+  --shadow-panel: 0 8px 24px rgba(0, 0, 0, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-pop: 0 14px 36px rgba(0, 0, 0, 0.52);
+  --ease: cubic-bezier(0.2, 0.7, 0.3, 1);
+}
