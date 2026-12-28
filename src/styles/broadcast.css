@@ -2128,12 +2128,16 @@ textarea {
 
 /* ==================== RESPONSIVE ==================== */
 @media (max-width: 1020px) {
+  /* OS 窗口内嵌宽度下保持左右布局，不上下堆叠撑高面板 */
   .showcase-hero {
-    grid-template-columns: 1fr;
-    padding: 12px 14px 8px;
+    grid-template-columns: minmax(210px, 0.9fr) minmax(340px, 1.3fr);
+    padding: 10px 14px;
+    min-height: 132px;
   }
+  .showcase-title { font-size: 24px; }
   .showcase-stage {
-    --ring-r: 190px;
+    --ring-r: 175px;
+    height: 122px;
   }
   .broadcast-stage {
     grid-template-columns: 1fr;
@@ -2158,4 +2162,9 @@ textarea {
   .champ-grid {
     grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
   }
+}
+
+@media (max-width: 640px) {
+  .showcase-hero { grid-template-columns: 1fr; padding: 10px 12px 6px; }
+  .showcase-stage { --ring-r: 150px; height: 112px; }
 }
